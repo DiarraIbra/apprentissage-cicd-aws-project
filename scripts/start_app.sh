@@ -1,6 +1,6 @@
 #!/usr/bin/bash 
 
-sed -i 's/\[]/\["13.51.206.143"]/' /home/ubuntu/project_devops/agency/settings.py
+sed -i 's/\[]/\["your_IP_address"]/' /home/ubuntu/project_devops/agency/settings.py
 
 python manage.py migrate 
 python manage.py makemigrations     
